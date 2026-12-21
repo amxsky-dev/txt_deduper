@@ -1,1 +1,8 @@
 /.idea
+.workbuddy-ai/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*_去重后.*
+合并输出_*

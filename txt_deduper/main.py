@@ -25,6 +25,8 @@ if __name__ == "__main__":
         main()
     except KeyboardInterrupt:
         print("\n\n👋 程序被用户中断，再见！")
+    except EOFError:
+        print("\n\n👋 输入已结束，再见！")
     except Exception as e:
         print(f"\n❌ 致命错误: {e}")
         sys.exit(1)
