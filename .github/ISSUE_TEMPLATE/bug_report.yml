@@ -1,0 +1,52 @@
+name: 🐛 Bug 反馈
+description: 报告解析、去重、合并或 CLI 交互中的异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢反馈！请尽量填写完整信息，便于复现与定位问题。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及模块
+      options:
+        - 纯文本 (TXT / LOG / MD)
+        - 表格 (CSV / XLSX / XLS)
+        - 富文本 (PDF / DOCX)
+        - 去重引擎 / 流式模式
+        - CLI 菜单与交互
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 简述实际结果与期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 运行环境
+      description: Python 版本、操作系统、是否安装 `requirements.txt` 依赖
+      placeholder: "Python 3.11 / Windows 11 / 已安装可选依赖"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 报错信息或最小样例
+      description: 可粘贴 traceback 或几行脱敏样例数据，请勿上传包含隐私的真实文件
+      render: shell

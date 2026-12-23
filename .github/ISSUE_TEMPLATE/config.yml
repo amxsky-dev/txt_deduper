@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 安全漏洞反馈
+    url: https://github.com/sky666svip-beep/txt_deduper/security/advisories/new
+    about: 请勿公开提交漏洞细节或含有隐私数据的样例文件，请使用 GitHub 私密漏洞报告

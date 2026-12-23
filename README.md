@@ -1,5 +1,14 @@
 # txt_deduper
 
+[![CI](https://github.com/sky666svip-beep/txt_deduper/actions/workflows/ci.yml/badge.svg)](https://github.com/sky666svip-beep/txt_deduper/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![pytest](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)
+
+<p align="center">
+  <img src="docs/deduper-flow.png" alt="txt_deduper 多格式解析与去重流程示意图" width="100%" />
+</p>
+
 交互式命令行去重工具：支持 TXT / LOG / MD / CSV / XLSX / XLS / PDF / DOCX，提供单文件查看与去重、双文件对比与互清、合并去重三类操作。
 
 ## 环境与安装
@@ -121,3 +130,11 @@ pytest -q
 - 表头探测是启发式规则，全文本且无数字列的数据可能无法识别表头，请在 CLI 中手动确认或通过 `has_header` 参数指定。
 - 流式模式目前仅用于单文件纯文本去重（>200MB 时在 CLI 中可选）。
 - 表格按列位置合并时要求两份表格列数一致，否则报错并提示。
+
+## 🤝 参与贡献
+
+欢迎通过 [Bug 反馈](./.github/ISSUE_TEMPLATE/bug_report.yml)、[功能建议](./.github/ISSUE_TEMPLATE/feature_request.yml) 或 Pull Request 参与项目；提交 PR 前请按 [PR 模板](./.github/PULL_REQUEST_TEMPLATE.md) 完成自检，CI 会在 Python 3.9 / 3.11 / 3.13 上自动运行测试。
+
+## 📄 许可证
+
+[MIT License](./LICENSE)
