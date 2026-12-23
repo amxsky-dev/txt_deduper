@@ -6,7 +6,7 @@
 ![pytest](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)
 
 <p align="center">
-  <img src="docs/deduper-flow.png" alt="txt_deduper 多格式解析与去重流程示意图" width="100%" />
+  <img src="docs/deduper-flow.jpg" alt="txt_deduper 多格式解析与去重流程示意图" width="100%" />
 </p>
 
 交互式命令行去重工具：支持 TXT / LOG / MD / CSV / XLSX / XLS / PDF / DOCX，提供单文件查看与去重、双文件对比与互清、合并去重三类操作。
